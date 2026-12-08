@@ -1,41 +1,41 @@
 {
-  "generated_et": "2026-12-04 21:35 ET",
+  "generated_et": "2026-12-08 01:50 ET",
   "quotes": {
     "TSLA": {
-      "price": 410.65,
-      "change": -14.11,
-      "change_pct": -3.32,
-      "asof_et": "2026-12-04 close"
+      "price": 368.12,
+      "change": -42.53,
+      "change_pct": -10.36,
+      "asof_et": "2026-12-07 close"
     },
     "NVDA": {
-      "price": 138.81,
-      "change": -11.76,
-      "change_pct": -7.81,
-      "asof_et": "2026-12-04 close"
+      "price": 130.87,
+      "change": -7.94,
+      "change_pct": -5.72,
+      "asof_et": "2026-12-07 close"
     },
     "SMH": {
-      "price": 440.79,
-      "change": -28.38,
-      "change_pct": -6.05,
-      "asof_et": "2026-12-04 close"
+      "price": 423.32,
+      "change": -17.47,
+      "change_pct": -3.96,
+      "asof_et": "2026-12-07 close"
     },
     "AMD": {
-      "price": 451.14,
-      "change": -39.29,
-      "change_pct": -8.01,
-      "asof_et": "2026-12-04 close"
+      "price": 428.69,
+      "change": -22.45,
+      "change_pct": -4.98,
+      "asof_et": "2026-12-07 close"
     },
     "XLK": {
-      "price": 160.81,
-      "change": -6.28,
-      "change_pct": -3.76,
-      "asof_et": "2026-12-04 close"
+      "price": 157.23,
+      "change": -3.58,
+      "change_pct": -2.23,
+      "asof_et": "2026-12-07 close"
     },
     "NQ=F": {
-      "price": 26925.0,
-      "change": -731.5,
-      "change_pct": -2.64,
-      "asof_et": "2026-12-04 close"
+      "price": 26701.75,
+      "change": 211.0,
+      "change_pct": 0.8,
+      "asof_et": "2026-12-08 close"
     }
   }
 }
