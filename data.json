@@ -1,40 +1,40 @@
 {
-  "generated_et": "2026-12-16 04:17 ET",
+  "generated_et": "2026-12-16 20:31 ET",
   "quotes": {
     "TSLA": {
       "price": NaN,
       "change": NaN,
       "change_pct": NaN,
-      "asof_et": "2026-12-15 close"
+      "asof_et": "2026-12-16 close"
     },
     "NVDA": {
       "price": NaN,
       "change": NaN,
       "change_pct": NaN,
-      "asof_et": "2026-12-15 close"
+      "asof_et": "2026-12-16 close"
     },
     "SMH": {
       "price": NaN,
       "change": NaN,
       "change_pct": NaN,
-      "asof_et": "2026-12-15 close"
+      "asof_et": "2026-12-16 close"
     },
     "AMD": {
       "price": NaN,
       "change": NaN,
       "change_pct": NaN,
-      "asof_et": "2026-12-15 close"
+      "asof_et": "2026-12-16 close"
     },
     "XLK": {
       "price": NaN,
       "change": NaN,
       "change_pct": NaN,
-      "asof_et": "2026-12-15 close"
+      "asof_et": "2026-12-16 close"
     },
     "NQ=F": {
-      "price": 26309.5,
-      "change": 561.0,
-      "change_pct": 2.18,
+      "price": 26521.0,
+      "change": 772.5,
+      "change_pct": 3.0,
       "asof_et": "2026-12-16 close"
     }
   }
